@@ -4,7 +4,7 @@ Strona Zakładu Elektro-Instalacyjnego Wojciech Kumala (od 1978): oferta, realiz
 
 > Wersja 2 powstaje w [`qmala_v2`](https://github.com/FabianAdrianW/qmala_v2).
 
-> *EN: Website for an electrical-installation company with a Git-based CMS: the owner edits content in a web panel, each save rebuilds the static site. Eleventy, Decap CMS, GitHub Actions → GitHub Pages / Netlify. Zero monthly cost, no database.*
+> *EN: Website for an electrical-installation company with a Git-based CMS: the owner edits content in a web panel, each save rebuilds the static site. Eleventy, Sveltia CMS (Decap-compatible), GitHub Actions → GitHub Pages / Netlify. Zero monthly cost, no database.*
 
 ## Stack
 
