@@ -1,0 +1,10 @@
+[
+  { "glowna": true,  "q": "Jak wyceniacie prace?", "a": "Liczymy według KNR albo indywidualnie i mówimy, z czego wynika cena. Cenę można negocjować. Najtaniej poprawia się instalację na papierze, więc już przy projektowaniu doradzamy, co zmienić, zanim ruszy budowa." },
+  { "glowna": false, "q": "Kto przygotowuje wycenę?", "a": "Wycenę przygotowuje Mirosław Kumala, założyciel zakładu. Rozmawiasz z ludźmi, którzy sami wyceniają robotę i odpowiadają za nią własnym nazwiskiem." },
+  { "glowna": true,  "q": "Czy pracujecie poza Wrocławiem?", "a": "Najczęściej pracujemy we Wrocławiu i okolicach, ale dojedziemy dalej. Działamy w całej Polsce." },
+  { "glowna": true,  "q": "Czy przyjeżdżacie do awarii?", "a": "Tak. Usuwanie awarii elektrycznych jest w naszej ofercie, obok nowych instalacji i modernizacji." },
+  { "glowna": true,  "q": "Czy wykonujecie pomiary i przeglądy instalacji?", "a": "Tak. Wykonujemy pomiary elektryczne oraz przeglądy okresowe instalacji elektrycznych i odgromowych. Po zakończeniu robót przekazujemy dokumentację." },
+  { "glowna": false, "q": "Czym jest system LCN?", "a": "To system inteligentnego domu, w którym światłem, roletami i ogrzewaniem steruje się z jednego miejsca. Jesteśmy partnerem LCN i instalujemy takie systemy." },
+  { "glowna": false, "q": "Jak wygląda współpraca krok po kroku?", "a": "Są cztery kroki: rozmowa o obiekcie, zakresie i terminie; wycena; wykonanie zgodnie z projektem i normami; pomiary, odbiór i dokumentacja." },
+  { "glowna": true,  "q": "Od jak dawna działa firma?", "a": "Od 1978 roku. Zakład założył Mirosław Kumala, a od 1999 roku pracuje w nim syn Wojciech, który dziś prowadzi firmę." }
+]
