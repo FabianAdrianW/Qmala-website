@@ -31,6 +31,29 @@ export default function (cfg) {
   cfg.addFilter("tel", (n) => "tel:+48" + String(n || "").replace(/\D/g, ""));
   cfg.addFilter("digits", (n) => String(n || "").replace(/\D/g, ""));
 
+  // Netlify podaje podstrony bez ".html"; canonical i mapa strony używają tej samej formy
+  cfg.addFilter("adres", (u) => String(u || "/").replace(/index\.html$/, "").replace(/\.html$/, ""));
+
+  // Dane strukturalne firmy (schema.org). Wszystko z src/_data/site.json, więc zmiana w panelu zmienia też je.
+  cfg.addFilter("firmaLd", (s, baseUrl, opis) => {
+    const [kod, ...miasto] = s.siedziba_miasto.split(" ");
+    const kontakt = (telefon, email, typ) => ({ "@type": "ContactPoint", contactType: typ, telephone: "+48 " + telefon, email, areaServed: "PL", availableLanguage: "pl" });
+    const ld = {
+      "@context": "https://schema.org", "@type": "Electrician", "@id": baseUrl + "/#firma",
+      name: "Qmala", legalName: s.nazwa, description: opis, url: baseUrl + "/",
+      logo: baseUrl + "/brand/logo-light.png", image: baseUrl + "/brand/og.jpg",
+      telephone: "+48 " + s.telefon, email: s.email_biuro,
+      address: { "@type": "PostalAddress", streetAddress: s.siedziba_ulica, postalCode: kod, addressLocality: miasto.join(" "), addressCountry: "PL" },
+      areaServed: { "@type": "City", name: "Wrocław" },
+      foundingDate: "1978", taxID: s.nip,
+      identifier: { "@type": "PropertyValue", propertyID: "REGON", value: s.regon },
+      contactPoint: [kontakt(s.telefon, s.email_biuro, "biuro"), kontakt(s.telefon_wyceny, s.email_wyceny, "wycena")],
+    };
+    const profile = [s.facebook, s.instagram].filter(Boolean);
+    if (profile.length) ld.sameAs = profile;
+    return JSON.stringify(ld).replace(/</g, "\\u003c");
+  });
+
   cfg.addFilter("ileZdjec", (items) => items.reduce((n, i) => n + i.data.foto.length, 0));
   cfg.addFilter("lata", (items) => [...new Set(items.map((i) => i.data.rok).filter(Boolean))]);
 

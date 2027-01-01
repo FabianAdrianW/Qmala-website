@@ -1,0 +1,13 @@
+---
+permalink: sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in ["/", "/oferta", "/realizacje", "/referencje", "/o-firmie"] %}
+  <url><loc>{{ baseUrl }}{{ p }}</loc></url>
+{%- endfor %}
+{%- if praca.widoczna %}
+  <url><loc>{{ baseUrl }}/praca</loc></url>
+{%- endif %}
+</urlset>
