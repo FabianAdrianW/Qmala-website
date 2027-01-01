@@ -1,0 +1,10 @@
+{%- set pytania = faq | faqWybor(tylkoGlowna) %}
+<div class="faq">
+  {%- for p in pytania %}
+  <details>
+    <summary>{{ p.q }}</summary>
+    <p class="faq-a">{{ p.a }}</p>
+  </details>
+  {%- endfor %}
+</div>
+<script type="application/ld+json">{{ pytania | faqLd | safe }}</script>

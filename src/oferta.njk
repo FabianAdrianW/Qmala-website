@@ -67,6 +67,14 @@ grupy:
         </dl>
       </article>
     </div>
+    <section class="faq-sec" id="faq" aria-labelledby="faq-h">
+      <div class="about-head">
+        <h2 id="faq-h">Najczęstsze pytania</h2>
+        <p>O wycenie, zakresie prac i współpracy.</p>
+      </div>
+      {%- set tylkoGlowna = false %}
+      {%- include "faq.njk" %}
+    </section>
 {% set cta = "Nie widzisz swojego tematu? Zadzwoń, pewnie też to robimy." %}{% include "cta.njk" %}
   </div>
 </section>

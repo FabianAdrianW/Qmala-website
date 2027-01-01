@@ -54,6 +54,13 @@ export default function (cfg) {
     return JSON.stringify(ld).replace(/</g, "\\u003c");
   });
 
+  // FAQ: te same pytania widać na stronie i w danych strukturalnych (FAQPage)
+  cfg.addFilter("faqWybor", (lista, tylkoGlowna) => (tylkoGlowna ? lista.filter((p) => p.glowna) : lista));
+  cfg.addFilter("faqLd", (lista) => JSON.stringify({
+    "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: lista.map((p) => ({ "@type": "Question", name: p.q, acceptedAnswer: { "@type": "Answer", text: p.a } })),
+  }).replace(/</g, "\\u003c"));
+
   cfg.addFilter("ileZdjec", (items) => items.reduce((n, i) => n + i.data.foto.length, 0));
   cfg.addFilter("lata", (items) => [...new Set(items.map((i) => i.data.rok).filter(Boolean))]);
 
