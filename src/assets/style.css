@@ -479,3 +479,4 @@ p.lede { font-size: var(--fs-2); line-height: 1.45; }
 .faq details[open] summary::after { content: "\2013"; }
 .faq-a { padding: 0 1.25rem 1.25rem; color: var(--ink-2); max-width: 44rem; }
 .faq-sec .more { margin-top: var(--s-3); }
+.faq-sec[id] { scroll-margin-top: 5.75rem; }

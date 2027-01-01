@@ -1,6 +1,8 @@
 [
   { "glowna": true,  "q": "Jak wyceniacie prace?", "a": "Liczymy według KNR albo indywidualnie i mówimy, z czego wynika cena. Cenę można negocjować. Najtaniej poprawia się instalację na papierze, więc już przy projektowaniu doradzamy, co zmienić, zanim ruszy budowa." },
   { "glowna": false, "q": "Kto przygotowuje wycenę?", "a": "Wycenę przygotowuje Mirosław Kumala, założyciel zakładu. Rozmawiasz z ludźmi, którzy sami wyceniają robotę i odpowiadają za nią własnym nazwiskiem." },
+  { "glowna": false, "q": "Jak poprosić o wycenę?", "a": "Zadzwoń albo napisz: numery telefonów i adresy e-mail są w sekcji Kontakt na stronie głównej. Opowiedz, jaki to obiekt, czego dotyczą prace i na kiedy ich potrzebujesz. Od tej rozmowy zaczynamy wycenę." },
+  { "glowna": false, "q": "Czy materiały kupujecie u siebie?", "a": "Współpracujemy z hurtowniami, więc za materiały płacisz mniej." },
   { "glowna": true,  "q": "Czy pracujecie poza Wrocławiem?", "a": "Najczęściej pracujemy we Wrocławiu i okolicach, ale dojedziemy dalej. Działamy w całej Polsce." },
   { "glowna": true,  "q": "Czy przyjeżdżacie do awarii?", "a": "Tak. Usuwanie awarii elektrycznych jest w naszej ofercie, obok nowych instalacji i modernizacji." },
   { "glowna": true,  "q": "Czy wykonujecie pomiary i przeglądy instalacji?", "a": "Tak. Wykonujemy pomiary elektryczne oraz przeglądy okresowe instalacji elektrycznych i odgromowych. Po zakończeniu robót przekazujemy dokumentację." },
