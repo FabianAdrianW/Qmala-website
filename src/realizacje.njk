@@ -23,7 +23,7 @@ description: "Zdjęcia z realizacji Zakładu Elektro-Instalacyjnego Wojciech Kum
         {%- if d.foto.length %}
         <div class="shots">
           {%- for f in d.foto %}
-          <button class="shot" type="button" data-set="{{ r.fileSlug }}" data-full="{{ f.full }}" data-cap="{{ d.title }}" aria-label="Powiększ zdjęcie {{ loop.index }} z {{ d.foto.length }}: {{ d.title }}"><img src="{{ f.thumb }}" alt="" loading="lazy" width="{{ f.w }}" height="{{ f.h }}"></button>
+          <button class="shot" type="button" data-set="{{ r.fileSlug }}" data-full="{{ f.full }}" data-cap="{{ d.title }}" aria-label="Powiększ zdjęcie {{ loop.index }} z {{ d.foto.length }}: {{ d.title }}"><img src="{{ f.thumb }}" alt="{{ d.title }}" loading="lazy" width="{{ f.w }}" height="{{ f.h }}"></button>
           {%- endfor %}
         </div>
         {%- endif %}
